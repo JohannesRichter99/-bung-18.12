@@ -1,0 +1,51 @@
+body{
+    background-color: white;
+}
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 100;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif  
+}
+#button1{
+    
+    background-color: black;
+    color: white;
+    border-color: rgb(17, 211, 146);
+    border: 100px;
+    align-self: center;
+    height: 200px;
+    width: 300px;
+    font-size: 50;
+    
+}
+#button1:hover{
+    box-shadow: 0 8px 16px 0 rgb(9, 255, 0);
+    color: yellow;
+    background-color: green;
+
+}
+
+#button2{
+    
+    background-color: black;
+    color: white;
+    border-color: rgb(17, 211, 146);
+    border: 100px;
+    align-self: center;
+    height: 200px;
+    width: 300px;
+    font-size: 50;
+    
+}
+#button2:hover{
+    box-shadow: 0 8px 16px 0 rgb(255, 0, 0);
+    color: yellow;
+    background-color: red;
+}
+#output{
+    color: "black";
+    font-size: 100;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#
